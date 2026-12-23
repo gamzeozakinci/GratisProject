@@ -95,8 +95,8 @@ public class CatalogTests extends BaseTest {
 
         PLPPage plp = new PLPPage(page);
 
-        product = page.locator("a[href*='-p-']:has(h5)")
-                .first().locator("h5").innerText();
+        product = page.locator("a[href*='-p-']:has(h3)")
+                .first().locator("h3").innerText();
         System.out.println("product: " + product);
 
         plp.addRWishlist1();

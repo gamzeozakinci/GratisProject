@@ -53,7 +53,7 @@ Please run it sparingly, and respect the website's terms of use. If you are a re
 | Layer | Tool |
 |---|---|
 | Language | Java 17 |
-| Browser automation | Playwright for Java 1.47 |
+| Browser automation | Playwright for Java 1.64 |
 | Test runner | TestNG 7.10 |
 | Build | Maven |
 | Reporting | ExtentReports 5 (HTML) |

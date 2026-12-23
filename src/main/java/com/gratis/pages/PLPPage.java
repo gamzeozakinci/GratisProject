@@ -46,7 +46,7 @@ public class PLPPage {
     }
 
     public void clickFirstItem() {
-        page.locator("a[href*='-p-']:has(h5)").first().click();
+        page.locator("a[href*='-p-']:has(h3)").first().click();
 
     }
 

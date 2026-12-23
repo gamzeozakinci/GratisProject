@@ -58,7 +58,7 @@ public class FilterSortTests extends BaseTest {
 
         acceptCookiesIfPresent();
 
-        Locator firstProduct = page.locator("a[href*='-p-']:has(h5)").first();
+        Locator firstProduct = page.locator("a[href*='-p-']:has(h3)").first();
         assertThat(firstProduct).isVisible(); // let the page settle first
         String product = firstProduct.innerText();
 

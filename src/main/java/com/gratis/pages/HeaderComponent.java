@@ -78,10 +78,10 @@ public class HeaderComponent {
     }
 
     public Locator searchSuggestions() {
-        Locator items = page.locator("//ul[@class=\"-mx-5 flex flex-col divide-y divide-gray-100 border-b border-gray-100 " +
-                "lg:mx-0 lg:divide-y-0 lg:border-b-0\"]//li");
-
-        return items;
+        // The "İlgili Markalar" (related brands) list uses the exact same classes, so
+        // anchor on the "İlgili Aramalar" (related searches) heading to get only the
+        // search suggestions.
+        return page.locator("//h6[normalize-space()=\"İlgili Aramalar\"]/parent::div/following-sibling::ul[1]//li");
     }
 
     // 4 elements share this href - a real, currently-visible header icon

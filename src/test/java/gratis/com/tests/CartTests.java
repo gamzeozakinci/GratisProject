@@ -22,7 +22,7 @@ public class CartTests extends LoggedInBaseTest {
         hp.headerSacbakim();
 
         plp.add1stItem();
-        firstItem = page.locator("a[href*='-p-']").first().locator("h5").innerText();
+        firstItem = page.locator("a[href*='-p-']").first().locator("h3").innerText();
         cp.cartButton();
 
         assertThat(cp.cartItem(firstItem)).isVisible();
